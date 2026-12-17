@@ -23,6 +23,7 @@ This skill holds what is the character's own: the Roblox look, the part map, the
 - [concept-views](../../3d/concept-views/README.md): the views and the part sheets.
 - [model-check](../../3d/model-check/README.md): each part against its sheet, and the whole against the concept.
 - [detail-polish](../../3d/detail-polish/README.md): hair, muscles and small details.
+- [uv-paint](../../3d/uv-paint/README.md): the paint, through each part's UV map.
 - [rig-and-moves](../rig-and-moves/README.md): R15 and R6, and your animations on both.
 - [roblox-export](../roblox-export/README.md): the files for Roblox.
 - [studify](../studify/README.md): studs, when you ask for them.
@@ -34,7 +35,7 @@ This skill holds what is the character's own: the Roblox look, the part map, the
 - FFmpeg.
 - For the builder: Codex with GPT-6.3 Astra and the SVG & 3D Design plugin, and a plan that can pay for it. Our runs read tens of millions of input tokens each, mostly cached. You can swap in any agent that runs Blender scripts and looks at pictures.
 - An image tool the builder can call for the concept views (we used the builder's own image generation).
-- Your own animations to test with, and your own way to paint UV textures.
+- Your own animations to test with.
 
 Check your machine first, with the skills installed beside each other: `python <skills>/builder-run/scripts/kit_check.py --skill character-from-drawings --blender <path to blender>`.
 
@@ -46,7 +47,7 @@ Check your machine first, with the skills installed beside each other: `python <
 ## What it will not do
 - Upload anything to your Roblox account without your yes.
 - Let the assistant build parts in place of the builder.
-- Paint textures for you, make or fit animations, or optimise meshes. Those are yours.
+- Make or fit animations, or optimise meshes. Those are yours.
 - Build props, vehicles, non-humanoid creatures or realistic characters.
 
 ## Safety

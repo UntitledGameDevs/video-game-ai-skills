@@ -8,6 +8,7 @@ Skills for making 3D game models with an AI coding assistant. These are the shar
 | [concept-views](concept-views/README.md) | Draws a model's concept one view per picture on locked cameras, and checks the views agree. |
 | [model-check](model-check/README.md) | Checks a build against its views from the same cameras, films it turning, and knows when to stop. |
 | [detail-polish](detail-polish/README.md) | Hair, muscles and small details, built after the big forms and checked up close. |
+| [uv-paint](uv-paint/README.md) | Paints any model through its UV map: the pattern checked first, the painting checked back on the model. |
 
 ## How they fit together
 

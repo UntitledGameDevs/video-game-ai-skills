@@ -10,6 +10,7 @@ Our own work is under the [MIT licence](LICENSE). When a skill builds on someone
 | [concept-views](3d/concept-views/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. |
 | [model-check](3d/model-check/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. |
 | [detail-polish](3d/detail-polish/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. |
+| [uv-paint](3d/uv-paint/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. The method follows the UV-guided texturing that Yorus dev shows in [his video](https://www.youtube.com/watch?v=BexQk5nifms); the words and every tool are our own. |
 | [rig-and-moves](roblox/rig-and-moves/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. `references/standard-rigs.json` holds the sizes and joints of Roblox's default R15 and R6 rigs, measured in Roblox Studio. |
 | [roblox-export](roblox/roblox-export/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. |
 | [studify](roblox/studify/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. The stud pictures in `studs/` are drawn by the script beside them. |

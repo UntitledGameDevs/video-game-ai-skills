@@ -1,0 +1,9 @@
+Edit attached picture 1: it is the finished painted texture sheet of one game object, laid out flat (its UV layout). Turn it into this sheet's HEIGHT MAP, a greyscale relief picture.
+
+- Keep every patch, line, stone, plank, rivet and motif exactly where it is and exactly the same size: the height map must lie perfectly on top of the painting.
+- White where the surface stands out (the tops of wood grain ridges, stone faces, rivet and bolt heads, raised trims and rims), black where it sinks (cracks, the gaps between planks and between stones, carved and engraved lines, holes), and a calm middle grey for large flat areas.
+- Paint the SHAPE of the surface only: ignore the colours and the painted light and shadow (a dark plank is not lower than a light plank; a painted shadow is not a hole).
+- It is a measurement, not a picture: as if scanned by a depth camera from straight above. A point's grey depends ONLY on how high it is. So a raised rim is equally bright on every side of it (its top-left edge and its bottom-right edge alike) and a groove is equally dark along its whole length: nothing is brighter on one side because of light.
+- No light from any direction, no shading, no shadows, no colour, no outlines, no text, no grid.
+- Outside the patches: plain flat middle grey.
+- The same picture size and framing as the attached sheet.

@@ -1,7 +1,7 @@
 ---
 name: character-from-drawings
 description: Turns one character concept (a picture or a video) into a blocky Roblox avatar, R15 and R6, part by part, the way Roblox itself builds avatars. Use when the user says "make this character into a model", "build them from the drawings", "character from drawings", "run the character skill", or brings character art for a blocky Roblox avatar. Not for props, vehicles, non-humanoid creatures or realistic characters; for chunky creatures use voxel-from-drawings.
-calls: builder-run, concept-views, model-check, detail-polish, rig-and-moves, roblox-export, studify
+calls: builder-run, concept-views, model-check, detail-polish, uv-paint, rig-and-moves, roblox-export, studify
 ---
 
 # Character from drawings
@@ -144,14 +144,16 @@ this skill's folder; `<skills>` is the folder that holds it and the other skills
     [roblox style](references/roblox-style.md) checks and the play-size test at 120 pixels tall; nothing the
     concept rests on the body stands off it (at most 0.05 studs).
 
-11. **Paint (the builder).** Unwrap every piece, give each mesh its own picture, and paint each part from its own
-    sheet: one picture each for the body blocks, the garments and the hair, closer ones for the head and hands.
-    The hair keeps the strand lines and shading it passed step 8 with; a garment is painted on its own piece,
-    never onto the block under it; the face stays a flat print unless the user asks otherwise; glow uses a material
-    Roblox can show (Neon, or a picture that lights itself). Never project the drawing's colours straight onto the
-    model: its highlights bake in and the front crumples. Use your own UV paint method (see Limits).
-    Check: no stretched or smeared paint on any side; the painted turn still matches the concept's overlays; still
-    Roblox blocky beside the default avatar.
+11. **Paint (the builder).** Unwrap every piece and give each mesh its own picture. Write the texture key from the
+    part map's material hexes, one slot per material. Then run `uv-paint` with: each rig's built file and its plain
+    saved copy; each part's own sheet as the concept its paint must match; the texture key; and the sheets, one
+    each for the body blocks, the garments and the hair, with the head and the hands as close-up sheets.
+    This skill's own rules for it: the hair keeps the strand lines and shading it passed step 8 with; a garment is
+    painted on its own piece, never onto the block under it; the face stays a flat print unless the user asks
+    otherwise; glow uses a material Roblox can show (Neon, or a picture that lights itself). Never project the
+    drawing's colours straight onto the model: its highlights bake in and the front crumples.
+    Check (besides uv-paint's): the painted turn still matches the concept's overlays; still Roblox blocky beside
+    the default avatar.
 
 12. **Export.** Run `roblox-export` with: R15 and R6, one mesh per body part with its picture attached, attached
     pieces as their own meshes. Studio only with the user's yes.
@@ -177,7 +179,7 @@ Sizes: head <h> studs, height <r15> / <r6> studs (sizes.json)
 <model-check's lines>
 <detail-polish's lines>
 <rig-and-moves' lines>
-Paint: <done / open>
+<uv-paint's lines>
 <roblox-export's line>
 Open for the user: <their verdict, the upload, anything they must decide>
 ```
@@ -211,8 +213,8 @@ muscular blocky avatar with stylised hair, clothes and two attached accessories.
 - **Moves:** 5 moves played on both rigs, with arm contacts handed to the animation side.
 
 ## Limits and hand-offs
-- **Paint:** no paint tool ships in this repo yet; step 11 is your own UV paint method. Our paint process is its
-  own skill (`uv-paint`) and will be added here.
+- **Paint:** the method, its tools and its checks are `uv-paint`. Its last step runs after `roblox-export`, on the
+  exported files.
 - **Animations:** none ship here; play your own on both rigs. Fitting moves to a character's shape is the animation
   side's job.
 - **Optimizing:** no optimizer ships here. Baking detail onto a light mesh is left to you.
