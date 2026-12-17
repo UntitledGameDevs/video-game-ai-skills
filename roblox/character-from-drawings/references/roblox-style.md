@@ -84,7 +84,7 @@ from the front, the three-quarter and the back, beside the concept scaled the sa
 it is recognised by is still there and named; no piece reads as noise or a blur; each piece's outline is a clear
 shape. A feature lost at play size goes up a tier or grows (section 1); detail that turns to noise goes down to paint.
 
-## Checks this page asks for (steps 4, 6, 9 and 12)
+## Checks this page asks for (steps 4, 5, 7 and 10)
 - Every form in `inventory.json` has its tier, and the sheets draw it at that tier (shape in the outline, relief
   shallow, paint flat).
 - On the mesh: relief no deeper or prouder than 0.08 w; shape-tier pieces at least 0.03 w thick at every seen edge;

@@ -1,4 +1,4 @@
-"""Which edge of each locked view is a part's flat contact side? (character-from-drawings, steps 4 and 6)
+"""Which edge of each locked view is a part's flat contact side? (character-from-drawings, steps 4 and 5)
 
 A part sheet is drawn alone, so the picture tool cannot see which side of an arm touches the torso; in an earlier run
 it guessed wrong in the three-quarter view and padded the side that meets the body. This names it per view.

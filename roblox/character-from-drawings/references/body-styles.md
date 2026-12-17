@@ -14,7 +14,7 @@ drawn sheet of that region has them attached. The row below is then only the nea
 row's own picture is the target only where the concept does not show the region (covered, cropped, a rough sketch).
 
 Both are written in `brief.md` at step 2, picked from the user's words or the concept, and the user sees them with
-the concept art (step 7) while the run goes on. The way of building never changes: whole blocks on Roblox's joints,
+the concept art (step 3) while the run goes on. The way of building never changes: whole blocks on Roblox's joints,
 nothing cut at a joint, the paint shades what is carved and invents nothing, no round bulbs stuck on a flat face.
 
 ## 1. The frame: Roblox's own body scales
@@ -23,7 +23,7 @@ depth, head, body type (0 classic blocky to 1 more realistic) and proportion (0 
 type above 0). Pick the six from the concept (a stocky dwarf: low height, full width and depth; a slender elf: body
 type and proportion up; a kid: low height, big head). Keep them inside the ranges Roblox allows today, looked up
 every run in Roblox's own documentation, never from memory: the ranges have changed before. Turn them into studs
-with `scripts/rig_points.py` (Roblox's own rig sizes from `standard-rigs.json`), and write the six and the date you
+with rig-and-moves' `rig_points.py` (Roblox's own rig sizes from `standard-rigs.json`), and write the six and the date you
 looked them up in `sizes.json`. R6 has no scales: its classic blocks keep their sizes and take the same style rows.
 
 ## 2. The style of each region
@@ -38,7 +38,7 @@ takes the style of the clothes' surface (cloth folds are the forms carved).
 |---|---|---|
 | round | the corner radius of the block's outline, front and side | `scripts/body_style.py` on a drawn view or a render of the built part |
 | swell | how far the widest form pushes past the block's narrower end | `scripts/body_style.py` |
-| carve | the deepest groove or panel line below the surface beside it | on the mesh, in Blender (step 9) |
+| carve | the deepest groove or panel line below the surface beside it | on the mesh, in Blender (step 7) |
 | forms | what is carved, named one by one | by eye, against the row's list and the concept |
 
 ### The rows
