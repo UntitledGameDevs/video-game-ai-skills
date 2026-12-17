@@ -4,6 +4,7 @@ What changed in this repo, newest first.
 
 ## Unreleased
 
+- New in `roblox/`: `roblox-studio`. Connecting Claude or Codex to Roblox Studio's own MCP server, and the safe way to work there: your own window by exact name, one copy, Luau that returns its answer, pictures read and counted, effects judged from a recording, and no publishing.
 - New in `roblox/`: `roblox-dev-short`. One sentence in, a finished upright Short out: the prompt plan, the typing panel inside the phone's safe box, the keyboard track, the mix at a set loudness, and an audit of every key, the text and the level.
 - New in `3d/`: `uv-paint`, the paint as its own skill. Twelve checked steps and their tools: the template and edge guide, the ring test, the record of every picture call, the colour grades, the wire over the painting, the photographs on the model, and the bump and finish maps.
 - `roblox/character-from-drawings` runs `uv-paint` at its paint step.

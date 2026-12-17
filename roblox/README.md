@@ -17,6 +17,12 @@ Start here. Each one turns a concept into a finished model.
 |---|---|
 | [roblox-dev-short](roblox-dev-short/README.md) | Turns one sentence into a finished upright Short: typed prompts build a Roblox-style scene around a moving player, animated in Blender. |
 
+## Studio
+
+| Skill | What it does |
+|---|---|
+| [roblox-studio](roblox-studio/README.md) | Connects your assistant to Roblox Studio and works there the safe way: your own window only, every picture read, never a publish. |
+
 ## Shared Roblox jobs
 
 The making skills run these by name. You can also ask for one on its own.

@@ -16,6 +16,7 @@ Our own work is under the [MIT licence](LICENSE). When a skill builds on someone
 | [studify](roblox/studify/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. The stud pictures in `studs/` are drawn by the script beside them. |
 | [character-from-drawings](roblox/character-from-drawings/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. The pictures in `references/body-styles/` were made with ChatGPT image generation from our own prompts; most keep the provenance tag OpenAI adds, which marks them as AI-made. |
 | [voxel-from-drawings](roblox/voxel-from-drawings/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. |
+| [roblox-studio](roblox/roblox-studio/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. The setup steps follow Roblox's own guide to the Studio MCP server; the server is part of Roblox Studio and keeps Roblox's terms. |
 | [roblox-dev-short](roblox/roblox-dev-short/README.md) | Untitled Game Devs | MIT | Nothing from other people is shipped. The end card draws a simple Discord-style mark when its words name Discord; no font, sound or picture is included. |
 
 The skills name tools you bring yourself (Blender, FFmpeg, Python libraries, Codex and its plugin, Roblox Studio). None of those are shipped here, and each keeps its own terms.
