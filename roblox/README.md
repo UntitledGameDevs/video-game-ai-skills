@@ -11,6 +11,12 @@ Start here. Each one turns a concept into a finished model.
 | [character-from-drawings](character-from-drawings/README.md) | Turns one character concept into a blocky Roblox avatar, R15 and R6, part by part. |
 | [voxel-from-drawings](voxel-from-drawings/README.md) | Turns one idea or drawing into a chunky, rigged and animated creature in the style of simulator pets. |
 
+## Video skills
+
+| Skill | What it does |
+|---|---|
+| [roblox-dev-short](roblox-dev-short/README.md) | Turns one sentence into a finished upright Short: typed prompts build a Roblox-style scene around a moving player, animated in Blender. |
+
 ## Shared Roblox jobs
 
 The making skills run these by name. You can also ask for one on its own.

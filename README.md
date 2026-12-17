@@ -12,7 +12,7 @@ Skills are grouped by game or engine. Each group has its own page.
 
 | Section | What is inside |
 |---|---|
-| [Roblox](roblox/README.md) | Skills for making Roblox games: avatars, creatures, rigs, exports and studs |
+| [Roblox](roblox/README.md) | Skills for making Roblox games: avatars, creatures, rigs, exports, studs and a prompt-driven Short |
 | [3D](3d/README.md) | The shared 3D jobs any model-making skill runs: the builder run, concept views, the model check, the detail polish and the UV paint |
 
 More sections come as we make more kinds of games.

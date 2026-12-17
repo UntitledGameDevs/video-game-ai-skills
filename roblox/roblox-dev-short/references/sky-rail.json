@@ -1,0 +1,44 @@
+{
+  "concept": "I build a sky railway and race a runaway storm.",
+  "title": ["AI builds", "Sky Rail"],
+  "subtitle": "Roblox in 8 prompts",
+  "frames": 2400,
+  "outro": 2220,
+  "lufs": -14,
+  "headline": ["Make your own", "Roblox games", "like this"],
+  "card": ["Get the skill free", "Link in the description"],
+  "cast": [
+    {"id": "pilot", "type": "block avatar", "forms": ["runner", "engineer", "glider pilot"]},
+    {"id": "cart", "type": "rail vehicle"},
+    {"id": "rail", "type": "articulated terrain"},
+    {"id": "express", "type": "moving obstacle"},
+    {"id": "drone", "type": "flying machine"}
+  ],
+  "interactions": [
+    {"actors": ["pilot"], "start": 168, "contact": 204, "end": 230, "check": "Outfit settles while the run continues. Verify the silhouette and all layer boundaries."},
+    {"actors": ["pilot", "cart", "rail"], "start": 390, "contact": 455, "end": 510, "check": "Carry the pilot onto the moving deck without a foot slide or a jump in world position."},
+    {"actors": ["express", "cart"], "start": 795, "contact": 933, "end": 1034, "check": "Check minimum clearance between vehicles on the bend and keep both visible."},
+    {"actors": ["drone", "pilot"], "start": 1310, "contact": 1406, "end": 1480, "check": "Hold the same grip point through the catch and separate into distinct arcs at release."},
+    {"actors": ["rail", "pilot"], "start": 1692, "contact": 1806, "end": 2028, "check": "Fold the rails into wings, flex them under load and leave space for the launch."}
+  ],
+  "prompts": [
+    {"start": 35, "action": 168, "text": "make me a rail engineer", "result": "Helmet clicks on mid-stride. The visor reflects a floating station."},
+    {"start": 268, "action": 390, "text": "build a sky railway under me", "result": "Sleepers slam home under planted boots. A maintenance trolley catches the next stride."},
+    {"start": 459, "action": 592, "text": "send a storm down the tracks", "result": "Rain combs sideways. A blue wall of hail races parallel to the track."},
+    {"start": 662, "action": 795, "text": "give that storm a freight train", "result": "Headlamps break the cloud. An enormous engine gains on the outside bend."},
+    {"start": 1020, "action": 1145, "text": "boost my trolley", "result": "The lever hits the stop. Twin fans spool up and the pilot leans forward."},
+    {"start": 1172, "action": 1310, "text": "break the bridge. call a rescue drone", "result": "The span tilts away. A drone catches the pilot by a backpack ring."},
+    {"start": 1370, "action": 1480, "text": "let the wind steal my ride", "result": "The rotor folds, then the drone spirals off. The pilot falls alone."},
+    {"start": 1555, "action": 1692, "text": "turn my rails into wings and outrun the storm", "result": "Rails curl into a glider, flex, then spring the pilot over the engine into sunrise."}
+  ],
+  "beats": [
+    [1540, "Drone light winks out"],
+    [1736, "Wing reveal"],
+    [1806, "Wings bow under load"],
+    [1892, "Wind-up"],
+    [1953, "Second compression"],
+    [2028, "Release"],
+    [2074, "Break the cloud wall"],
+    [2130, "Spread wings against sunrise and hold in motion"]
+  ]
+}
