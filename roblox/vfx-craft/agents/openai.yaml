@@ -1,0 +1,4 @@
+interface:
+  display_name: "VFX craft"
+  short_description: "Build any effect from real 3D meshes and check it from every side"
+  default_prompt: "Use $vfx-craft to make a water burst for when the hero lands."

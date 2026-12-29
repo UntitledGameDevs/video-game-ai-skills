@@ -41,7 +41,7 @@ Questions, requests and things you made with these: join the Untitled Game Devs 
 
 ## Licence
 
-Our own skills are free to use, change and share under the [MIT licence](LICENSE).
+Our own skills are free to use, change and share, in free and paid games alike, under the [MIT licence with the Commons Clause](LICENSE). What you make with them is yours. The one thing you may not do is sell the skills themselves, or a product or service whose value comes mainly from them.
 
 Some skills build on other people's work. Those parts keep their own terms. [SOURCES.md](SOURCES.md) lists every skill with where it came from and which licence applies.
 

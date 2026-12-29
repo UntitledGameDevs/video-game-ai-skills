@@ -23,6 +23,12 @@ Start here. Each one turns a concept into a finished model.
 |---|---|
 | [roblox-studio](roblox-studio/README.md) | Connects your assistant to Roblox Studio and works there the safe way: your own window only, every picture read, never a publish. |
 
+## Effects
+
+| Skill | What it does |
+|---|---|
+| [vfx-craft](vfx-craft/README.md) | Makes any effect look good in any style, built from real 3D shapes that wear their own pictures. |
+
 ## Shared Roblox jobs
 
 The making skills run these by name. You can also ask for one on its own.
